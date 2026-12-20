@@ -11,10 +11,9 @@ namespace Tyuiu.EsikovKD.Sprint3.Task5.V7.Lib
             {
                 for (int k = startValue2; k <= stopValue2; k++)
                 {
-                    res += 1 / Math.Cos(k);
+                    res += 1 / Math.Cos(k) + x;
                 }
             }
-            res += x;
             res = Math.Round(res, 3);
             return res;
         }
