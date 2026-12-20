@@ -10,10 +10,9 @@ namespace Tyuiu.EsikovKD.Sprint3.Task1.V7.Lib
             int k = startValue;
             while (k <= stopValue)
             {
-                res *= Math.Pow(value, k) + 1;
+                res *= (Math.Pow(value, k) + 1) * Math.Sin(5);
                 k++;
             }
-            res *= Math.Sin(5);
             res = Math.Round(res, 3);
             return res;
         }
